@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Anty 服务名称 -->
+    <key>Label</key>
+    <string>com.anty.assistant</string>
+    
+    <!-- 启动脚本路径 -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Volumes/MOVESPEED/下载/AIcode/anty/anty.py</string>
+    </array>
+    
+    <!-- 工作目录 -->
+    <key>WorkingDirectory</key>
+    <string>/Volumes/MOVESPEED/下载/AIcode/anty</string>
+    
+    <!-- 系统启动时自动运行 -->
+    <key>RunAtLoad</key>
+    <true/>
+    
+    <!-- 保持运行（崩溃自动重启） -->
+    <key>KeepAlive</key>
+    <dict>
+        <key>SuccessfulExit</key>
+        <false/>
+        <key>Crashed</key>
+        <true/>
+    </dict>
+    
+    <!-- 如果退出，10 秒后重启 -->
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+    
+    <!-- 标准输出日志 -->
+    <key>StandardOutPath</key>
+    <string>/tmp/anty.log</string>
+    
+    <!-- 错误输出日志 -->
+    <key>StandardErrorPath</key>
+    <string>/tmp/anty.error.log</string>
+    
+    <!-- 环境变量 -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+    
+    <!-- 进程类型 -->
+    <key>ProcessType</key>
+    <string>Background</string>
+    
+    <!-- 优先级 -->
+    <key>Nice</key>
+    <integer>0</integer>
+</dict>
+</plist>
